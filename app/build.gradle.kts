@@ -54,7 +54,7 @@ dependencies {
     implementation("com.google.inject:guice:7.0.0")
     implementation("com.squareup.okhttp3:okhttp:5.1.0")
     implementation("javax.annotation:javax.annotation-api:1.3.2")
-    implementation("net.dv8tion:JDA:5.6.1")
+    implementation("net.dv8tion:JDA:6.1.0")
     implementation(libs.guava)
 
     runtimeOnly("ch.qos.logback:logback-classic:1.5.18")
